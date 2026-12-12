@@ -90,7 +90,7 @@ Enable the I2C interface on the Raspberry Pi and configure the GPIO connections 
 Run the detection script from the repository root:
 
 ```bash
-python src/pothole_yolo.py --model models/best_ncnn_model --source usb0 --thresh 0.60 --resolution 640x480
+python src/pothole_yolo.py --model models/ncnn_model --source usb0 --thresh 0.60 --resolution 640x480
 ```
 
 The application also supports image and video inputs, configurable confidence thresholds, headless execution and CSV logging.
