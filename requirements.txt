@@ -1,0 +1,9 @@
+# Core Python Libraries for Real-Time Road Anomaly Detection
+# Target Hardware: Raspberry Pi 5 (8GB)
+# Installation: pip install -r requirements.txt
+
+opencv-python
+ultralytics
+lgpio
+RPLCD
+numpy
